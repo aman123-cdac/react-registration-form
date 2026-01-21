@@ -1,0 +1,37 @@
+ .dv_form{
+    color: rgb(209, 219, 219);
+    text-align: center;
+
+    margin-left: 400px;
+     margin-top: 10px; 
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.dv_list{
+    color: aqua;
+    text-align: center;
+
+    margin-left: 400px;
+    margin-top: 20px;
+    padding: 20px;
+    
+
+} 
+
+.dv_app{
+    
+    text-align: center;
+
+    margin-left: 400px;
+    margin-top: 20px;
+    color: rgb(106, 106, 154);
+    
+
+} 
+
+.error{
+
+    color: red;
+}
